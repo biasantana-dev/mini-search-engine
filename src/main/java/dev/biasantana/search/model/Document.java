@@ -20,8 +20,9 @@ public record Document(int id, String title, String content, String path) {
             throw new IllegalArgumentException("path não pode ser nulo ou em branco");
         }
 
-        // remove espaços em branco no início e no final da string
-        title = title.strip();
+
+        // normalização de strings - strip() remove espaços em branco no início e no fim da string
+        title = title.strip(); 
         path = path.strip();
     }
 }

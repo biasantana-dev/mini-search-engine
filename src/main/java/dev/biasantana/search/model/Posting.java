@@ -1,6 +1,7 @@
 package dev.biasantana.search.model;
 
-public record Posting(int docId, int termFrequency) {
+// docId é qual documento contém o termo, termFrequency é a quantas vezes aquele termo aparece naquele documento
+public record Posting(int docId, int termFrequency) { 
    // construtor compacto
    public Posting {
       // validações
