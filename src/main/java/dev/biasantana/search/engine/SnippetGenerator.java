@@ -32,6 +32,10 @@ public class SnippetGenerator {
             throw new IllegalArgumentException("O conteúdo e o título não podem ser nulos ou vazios.");
         }
 
+        if (sourceText.length() <= (long) radius * 2) {
+            return sourceText.strip();
+        }
+
         // inicializa a variável pra armazenar a posição da primeira ocorrência do termo da consulta
         int firstOccurrence = Integer.MAX_VALUE;
 
