@@ -42,8 +42,6 @@ public class SearchEngine {
         this.snippetGenerator = snippetGenerator;
     }
 
-    // 2 métodos publicos de busca: 
-
     // 1. busca versão curta
     public List<SearchResult> search(String query) {
         return search(query, DEFAULT_RESULT_LIMIT);
